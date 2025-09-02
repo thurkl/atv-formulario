@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário Completo</title>
+  <script src="form.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    form {
+      max-width: 400px;
+      margin: auto;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+    }
+
+    .checkbox-group,
+    .radio-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px;
+      width: 100%;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    pre {
+      background-color: #f4f4f4;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Formulário de Cadastro</h2>
+
+  <form id="formulario">
+    <label>
+      Nome (Text):
+      <input type="text" name="nome" required>
+    </label>
+
+    <label>
+      Email:
+      <input type="email" name="email" required>
+    </label>
+
+    <label>
+      Senha (Password):
+      <input type="password" name="senha" required>
+    </label>
+
+    <label>
+      Idade (Number):
+      <input type="number" name="idade" required>
+    </label>
+
+    <label>
+      Data de Nascimento (Date):
+      <input type="date" name="dataNascimento" required>
+    </label>
+
+    <label>
+      Gênero (Radio):
+      <div class="radio-group">
+        <label><input type="radio" name="genero" value="Masculino" required> Masculino</label>
+        <label><input type="radio" name="genero" value="Feminino"> Feminino</label>
+        <label><input type="radio" name="genero" value="Outro"> Outro</label>
+      </div>
+    </label>
+
+    <label>
+      Interesses (Checkbox):
+      <div class="checkbox-group">
+        <label><input type="checkbox" name="interesses" value="Esportes"> Esportes</label>
+        <label><input type="checkbox" name="interesses" value="Tecnologia"> Tecnologia</label>
+        <label><input type="checkbox" name="interesses" value="Música"> Música</label>
+      </div>
+    </label>
+
+    <label>
+      País (Select):
+      <select name="pais" required>
+        <option value="">Selecione...</option>
+        <option value="Brasil">Brasil</option>
+        <option value="Portugal">Portugal</option>
+        <option value="Outros">Outros</option>
+      </select>
+    </label>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <pre id="resultado"></pre>
+</body>
+</html>
